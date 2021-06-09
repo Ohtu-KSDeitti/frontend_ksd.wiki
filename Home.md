@@ -1,5 +1,5 @@
 Documentation of the Christian dating website :church: :two_hearts:
-* [API Documentation](https://github.com/Ohtu-KSDeitti/user-api/wiki/API-Documentation)
+* [API Documentation](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/API-Documentation)
   * [User-API](https://github.com/Ohtu-KSDeitti/user-api)
   * [Gateway](https://github.com/Ohtu-KSDeitti/gateway)
 * [Continuous integration pipeline](https://github.com/Ohtu-KSDeitti/user-api/wiki/Continuous-integration-pipeline)
