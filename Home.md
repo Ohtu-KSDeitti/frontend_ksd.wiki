@@ -7,6 +7,6 @@ Documentation of the Christian dating website :church: :two_hearts:
 * [Definition of done](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Definition-of-done)
 * [Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Front-end)
 * [Security](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Security)
-* [Testing](https://github.com/Ohtu-KSDeitti/user-api/wiki/Testing)
+* [Testing](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Testing)
 * User guide
 
