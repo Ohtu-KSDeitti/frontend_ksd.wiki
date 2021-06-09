@@ -8,5 +8,5 @@ Documentation of the Christian dating website :church: :two_hearts:
 * [Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Front-end)
 * [Security](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Security)
 * [Testing](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Testing)
-* User guide
+* [User guide](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/User-guide)
 
