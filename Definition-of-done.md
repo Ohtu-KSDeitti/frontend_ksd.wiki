@@ -31,4 +31,4 @@ Implement:
 
 Operate:
 
-- Staging server: AWS
+- Production server: AWS
