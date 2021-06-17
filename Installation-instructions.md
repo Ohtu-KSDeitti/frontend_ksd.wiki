@@ -36,15 +36,15 @@ To use test environment for cypress tests use command
 
 `yarn run start:test
 
-After this you have mocked GraphQL Apollo Provider running. Then run
+After this you have mocked GraphQL _ApolloProvider_  running. Then run
 
 `yarn run cypress:open`
 
-Then there will be automatically opening chrome window for testing client
+Then there will be automatically opening chrome window for client testing.
 
 ### Code quality
 
-For the quality maintenance this software is using Eslint. Front End is using Airbnb rules, Google for Back End. To check that the producted code is by the book, run command
+For the quality maintenance this software is using _ Eslint_ . Front End is configured with Airbnb rules, Google is set for the Back End. To check that the produced code is by the book, run command
 
 `yarn lint` 
 
