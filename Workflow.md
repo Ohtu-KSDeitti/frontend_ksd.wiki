@@ -22,4 +22,8 @@ git push -u origin <new_branch_name>
 
 Go to github: create pull request
 
-Someone else looks through your pull request
+Someone else looks through your pull 
+
+***
+
+After merging the current branch to the main – delete the branch
