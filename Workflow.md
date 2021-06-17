@@ -1,5 +1,7 @@
 # Workflow
 
+This document is for developers and its purpose is to make development easier. 
+
 ## git workflow when creating pull requests
 
 git checkout <new_branch_name>
