@@ -7,3 +7,5 @@ We use automated tests in the project so that only working code is added to prod
 <li>git merge main</li>
 <li>git push -u origin <new_branch_name></li>
 </ul>
+
+After git push the team member creates a pull request and waits for someone else to check the code before merging to master.
