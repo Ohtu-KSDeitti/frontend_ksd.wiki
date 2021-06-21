@@ -10,3 +10,14 @@ We use automated tests in the project so that only working code is added to prod
 
 After git push the team member creates a pull request and waits for someone else to check the code before merging to master.
 
+The automated tests are:
+    Code quality checked with ESlint
+        Front End: Airbnb
+        Back End: Google
+    Front End tested with: Cypress, Jest
+    Back End: Jest
+
+The test results can be seen with completion badges from the ReadME.md.
+
+
+
