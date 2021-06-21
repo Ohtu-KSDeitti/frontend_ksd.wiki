@@ -1,1 +1,1 @@
-Here is the page for Continuous integration pipeline.
+We use in the project automated tests so that only working code is added to production.
