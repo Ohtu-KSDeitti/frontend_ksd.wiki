@@ -34,7 +34,7 @@ To run _jest tests_ use command
 
 To use test environment for cypress tests use command
 
-`yarn run start:test
+`yarn run start:test`
 
 After this you have mocked GraphQL _ApolloProvider_  running. Then run
 
