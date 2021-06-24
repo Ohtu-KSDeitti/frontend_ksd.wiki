@@ -1,6 +1,6 @@
 ## Front end
 
-[Front endin repo](https://github.com/Ohtu-KSDeitti/frontend_ksd)
+[Front end repository](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 
 ### Front end style
 
