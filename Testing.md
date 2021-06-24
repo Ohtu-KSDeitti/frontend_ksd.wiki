@@ -1,5 +1,3 @@
-# Testing
-
 The application is tested with unit tests and integration tests. Microservices are tested mainly with unit tests and client side is tested mostly with integration tests and few unit tests.  
 
 ## Commands
