@@ -11,6 +11,7 @@ Program code is created and verified by collective intelligence. Changes made by
 - Token
   - Every database transaction has a TOKEN
   - SHA256 encryption for TOKEN generation
+  - TOKEN is set to expire in an hour
 - Encryption and validation of usernames, passwords and messages
 - Two-stage identification
   - Oauth authentication
