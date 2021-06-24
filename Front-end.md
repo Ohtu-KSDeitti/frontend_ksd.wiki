@@ -1,3 +1,7 @@
 ### Front end
 
 [Front endin repo](https://github.com/Ohtu-KSDeitti/frontend_ksd)
+
+## Front end style
+
+Front end is done using React-Bootstrap framework with some css customization.
