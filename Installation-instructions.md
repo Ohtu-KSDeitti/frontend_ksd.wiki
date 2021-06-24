@@ -2,7 +2,7 @@
 
 ## Development and local use 
 
-In order to run this project locally, you need to have `git` and `node` installed. This project was made using node version 17 so we don't recommend using anything older than that.
+In order to run this project locally, you need to have `git` and `node` installed. This project was made using node version 16 so we don't recommend using anything older than that.
 
 ## Yarn package manager 
 
