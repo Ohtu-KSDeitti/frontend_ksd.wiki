@@ -1,0 +1,1 @@
+Front end is done using React-Bootstrap framework with some css customization.
