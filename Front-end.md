@@ -17,4 +17,4 @@ As for the text the app uses font Cantarell and font-size is 20px and the color 
 
 Navbar custom uses background color lightgreen.
 
-The full index.css can be found in [index.css](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/src/index.css.)
+The full index.css can be found in [index.css](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/src/index.css).
