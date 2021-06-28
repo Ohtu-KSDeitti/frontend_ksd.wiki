@@ -4,3 +4,5 @@ After installed the program according [installation instructions](https://github
 
 The main page reveals, when the app is opened:
 
+![mainpage](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/mainpage.png)
+
