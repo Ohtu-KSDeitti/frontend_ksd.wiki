@@ -29,6 +29,14 @@ After successful registration, user are able to log in from the _Kirjaudu sis√§√
 
 ![login](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/login.gif)
 
+## Private view & Create Date Profile
+
+From the tab _Asetukset_ user are able to see his/hers private account details and create a date profile. After creating date profile, user can his/hers date profile on the _Oma sivu_ profile page:
+
+![createdate](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/createDate.gif)
+
+
+
 
 
 
