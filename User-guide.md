@@ -25,9 +25,9 @@ In addition there are password confirmation field that has to match with the pas
 
 ## Logging in & out
 
-After successful registration, user are able to log in from the _Kirjaudu sisään_ view:
+After successful registration, user are able to log in from the _Kirjaudu sisään_ view. User is able to logout from the navigation bar now:
 
-![login](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/login.png)
+![login](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/login.gif)
 
 
 
