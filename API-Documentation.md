@@ -1,5 +1,3 @@
-# API Documentation
-
 ## Gateway
 
 Gateway acts as a router for all GraphQL requests.
