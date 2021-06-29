@@ -16,7 +16,7 @@ The front end was designed with canva.com.
 
 The main background ![Main background](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/src/logos/Uusin.png)
 
-The logo was designed by the team ![Logo](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/src/logos/KDLOGO.png)
+The logo was designed by the team 6/21. ![Logo](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/src/logos/KDLOGO.png)
 
 The app uses googles font Dancing Script as a font for the headers (https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap).
 As for the text the app uses font Cantarell and font-size is 20px and the color is rgb(61, 57, 57).
