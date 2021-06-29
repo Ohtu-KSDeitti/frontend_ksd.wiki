@@ -4,8 +4,6 @@ After installed the program according [installation instructions](https://github
 
 The main page reveals, when the app is opened:
 
-![mainpage](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/images/mainpage.png)
-
 Here you are able to navigate to main page where we are at the moment("Pääsivu"), registration ("Rekisteröidy") or logging in ("Kirjaudu sisään"). There is text "Et ole kirjautunut" that implies user to register a new user or log in to use app. At the bottom of the page there are two clickable components that lead user to "Kristityt sinkut" Facebook-page or to this repository (frontend_ksd). 
 
 ## Register
