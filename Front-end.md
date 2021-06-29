@@ -1,5 +1,7 @@
 ## Front end
 
+The front end of the app is written in javascript and styled with bootstrap components and css features.  
+
 [Front end repository](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 
 ### Front end style
