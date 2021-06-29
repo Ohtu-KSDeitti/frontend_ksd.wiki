@@ -1,7 +1,9 @@
 ## Front end
 
-The front end of the app is written in javascript and styled with bootstrap components and css features.  
+The front end of the app is written in javascript and styled with bootstrap components and css features.
 
+All the designed pictures can be found in src -> logos-folder.   
+.
 [Front end repository](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 
 ### Front end style
