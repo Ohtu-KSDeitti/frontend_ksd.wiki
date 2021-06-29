@@ -4,7 +4,8 @@ The front end of the app is written in javascript and styled with bootstrap comp
 
 All the designed pictures can be found in src -> logos-folder. The canva designs use 
 [free media lisence](https://www.canva.com/policies/free-media/).  
-.
+
+
 [Front end repository](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 
 ### Front end style
