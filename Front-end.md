@@ -1,6 +1,6 @@
 ## Front end
 
-The front end of the app is written in javascript and styled with bootstrap components and css features.
+The front end of the app is written in JavaScript and React and styled with bootstrap components and css features.
 
 The main React component is in App.js that refers to other components of the app. Components can be found in the 
 src -> components -> templates -> eg. MainPage.js.
