@@ -2,7 +2,8 @@
 
 The front end of the app is written in javascript and styled with bootstrap components and css features.
 
-The main React component is in App.js that refers to other components of the app. Components can be found in the src->components->templates-> eg. MainPage.js.
+The main React component is in App.js that refers to other components of the app. Components can be found in the 
+src -> components -> templates -> eg. MainPage.js.
 
 All the designed pictures can be found in src -> logos-folder. The canva designs use 
 [free media lisence](https://www.canva.com/policies/free-media/).  
