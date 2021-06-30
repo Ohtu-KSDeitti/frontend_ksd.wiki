@@ -8,6 +8,7 @@ src -> components -> templates -> eg. MainPage.js.
 All the designed pictures can be found in src -> logos-folder. The canva designs use 
 [free media lisence](https://www.canva.com/policies/free-media/).  
 
+The front end will not work without correct env variables. You can get the variables from the product owner. Then you can create .env file in the front end folder and add REACT_APP_PORT, REACT_APP_GATEWAY_URI, REACT_APP_SERVICE_ID, REACT_APP_REGISTRATION_TEMPLATE and REACT_APP_USER_KEY variables. 
 
 [Front end repository](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 
