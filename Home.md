@@ -13,3 +13,4 @@ Documentation of the Christian dating website :church: :two_hearts:
 * [For future developers](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/For-Future-Developers)
 * [Workflow](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Workflow)
 * [Installation instructions](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/Installation-instructions)
+* [CI/CD&AWS](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/CI-CD-pipeline-and-AWS)
